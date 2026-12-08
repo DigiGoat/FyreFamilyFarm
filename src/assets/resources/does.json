@@ -120,19 +120,19 @@
         "startDate": "2026-05-13",
         "isCurrent": true,
         "lactationNumber": "2",
-        "daysInMilk": "156",
+        "daysInMilk": "199",
         "stats": {
           "milk": {
-            "achieved": "1350",
-            "projected": "2104"
+            "achieved": "1520",
+            "projected": "1856"
           },
           "butterfat": {
-            "achieved": "58",
-            "projected": "94"
+            "achieved": "67",
+            "projected": "88"
           },
           "protein": {
-            "achieved": "45",
-            "projected": "71"
+            "achieved": "51",
+            "projected": "65"
           }
         },
         "tests": [
@@ -167,6 +167,14 @@
             "butterfatPct": "4.5",
             "proteinPct": "3.5",
             "daysInMilk": "156"
+          },
+          {
+            "testNumber": 5,
+            "testDate": "2026-11-27",
+            "milk": "2.8",
+            "butterfatPct": "6.6",
+            "proteinPct": "4.8",
+            "daysInMilk": "199"
           }
         ]
       }
@@ -296,19 +304,19 @@
         "startDate": "2026-06-03",
         "isCurrent": true,
         "lactationNumber": "2",
-        "daysInMilk": "135",
+        "daysInMilk": "178",
         "stats": {
           "milk": {
-            "achieved": "1000",
-            "projected": "1672"
+            "achieved": "1140",
+            "projected": "1526"
           },
           "butterfat": {
-            "achieved": "43",
-            "projected": "79"
+            "achieved": "51",
+            "projected": "75"
           },
           "protein": {
-            "achieved": "34",
-            "projected": "60"
+            "achieved": "41",
+            "projected": "57"
           }
         },
         "tests": [
@@ -343,6 +351,14 @@
             "butterfatPct": "5.4",
             "proteinPct": "4.5",
             "daysInMilk": "135"
+          },
+          {
+            "testNumber": 5,
+            "testDate": "2026-11-27",
+            "milk": "2.9",
+            "butterfatPct": "6.2",
+            "proteinPct": "4.8",
+            "daysInMilk": "178"
           }
         ]
       }
@@ -421,19 +437,19 @@
         "startDate": "2026-05-29",
         "isCurrent": true,
         "lactationNumber": "1",
-        "daysInMilk": "140",
+        "daysInMilk": "183",
         "stats": {
           "milk": {
-            "achieved": "1090",
-            "projected": "1982"
+            "achieved": "1210",
+            "projected": "1622"
           },
           "butterfat": {
-            "achieved": "50",
-            "projected": "93"
+            "achieved": "56",
+            "projected": "78"
           },
           "protein": {
-            "achieved": "36",
-            "projected": "69"
+            "achieved": "42",
+            "projected": "57"
           }
         },
         "tests": [
@@ -468,6 +484,14 @@
             "butterfatPct": "5.9",
             "proteinPct": "4.5",
             "daysInMilk": "140"
+          },
+          {
+            "testNumber": 5,
+            "testDate": "2026-11-27",
+            "milk": "1.6",
+            "butterfatPct": "6.5",
+            "proteinPct": "4.7",
+            "daysInMilk": "183"
           }
         ]
       }
